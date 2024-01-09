@@ -2,4 +2,4 @@ Welcome to the wiki! This will show you how to create maps for the Stronghold mo
 
 ### Basics
 
-[Setup](stronghold_s5mp/wiki/basics/setup)
+[Setup](basics:setup)
